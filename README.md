@@ -2,9 +2,6 @@
 
 # 🚄 Raylı Sistemler Rehberi (Railway Systems Engineering Guide)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **Raylı Sistemler Rehberi**, mekanik, elektrik-elektronik, inşaat ve yazılım disiplinlerinin mükemmel bir uyum içinde çalıştığı **Raylı Sistemler Mühendisliği** alanında Türkçe hazırlanmış en kapsamlı, akademik derinliğe sahip açık kaynaklı yol haritası ve teknik referans deposudur.
 
 Bu depo, yüksek hızlı trenlerden (YHT) kentsel metro ağlarına, otonom sinyalizasyon sistemlerinden (CBTC) hat altyapısına kadar uzanan bu stratejik alanda uzmanlaşmak isteyen mühendisler için sıfırdan ileri seviyeye bir müfredat sunar.
